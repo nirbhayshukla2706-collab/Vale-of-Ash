@@ -1,0 +1,6 @@
+{
+  "name": "Vale of Ash",
+  "description": "A 3D mythic hack-and-slash browser action game with chained blade combos, heavy slams, parries, and a continuous 4-act campaign.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
